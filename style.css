@@ -1,0 +1,269 @@
+/* ======================================================
+   BASE — PAGE FOUNDATION
+   ====================================================== */
+
+   body {
+    margin: 0;
+    font-family: "Italianno", Georgia, serif;
+    background: #142335;
+    color: #ffffff;
+  
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+  
+    padding-top: 6px;
+    min-height: 100vh;
+    overflow: hidden;
+    position: relative;
+  }
+  
+  /* ======================================================
+     LACE — TOP ORNAMENT
+     ====================================================== */
+  
+  .lace {
+    position: fixed;
+    top: 0;
+    left: 0;
+  
+    width: 100vw;
+    height: 95px;
+    background-image: url("media/lace.png");
+    background-repeat: repeat-x;
+    background-position: top center;
+    background-size: auto 90%;
+  
+    pointer-events: none;
+    z-index: 100;
+  
+    filter: drop-shadow(0 0 4px rgba(255,255,255,0.75));
+  }
+  
+  /* ======================================================
+     CONTAINER — MAIN COLUMN
+     ====================================================== */
+  
+  .container {
+    width: 90%;
+    max-width: 260px;
+  
+    padding: 2.2rem 2rem;
+    text-align: center;
+  
+    position: relative;
+    z-index: 5;
+  }
+  
+  /* ======================================================
+     HEADER — HIJRI DATE
+     ====================================================== */
+  
+  header {
+    margin-top: 100px;
+    margin-bottom: 2.8rem;
+  
+    font-size: 3rem;
+    font-style: italic;
+  
+    text-shadow:
+      0 0 6px rgba(255,255,255,0.9),
+      0 0 18px rgba(255,255,255,0.6),
+      0 0 36px rgba(255,255,255,0.35);
+  }
+  
+  /* ======================================================
+     SEPARATOR
+     ====================================================== */
+  
+  .separator {
+    margin-top: 1.2rem;
+    font-size: 1.1rem;
+    color: rgba(255,255,255,0.85);
+  
+    text-shadow:
+      0 0 6px rgba(255,255,255,0.6),
+      0 0 18px rgba(255,255,255,0.35);
+  }
+  
+  /* ======================================================
+     PRAYER LIST
+     ====================================================== */
+  
+  #prayer-times {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+  
+  /* ======================================================
+     PRAYER BOX
+     ====================================================== */
+  
+  .prayer {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+  
+    padding: 0.35rem 0.9rem;
+    font-size: 1.75rem;
+  
+    border-radius: 1.2rem;
+    background: #5f7d99;
+    color: #ffffff;
+  
+    box-shadow:
+      inset 0 0 10px rgba(255,255,255,0.08),
+      0 0 18px rgba(108, 153, 227, 0.35);
+  
+    text-shadow:
+      0 0 6px rgba(255,255,255,0.7),
+      0 0 14px rgba(255,255,255,0.4);
+  }
+  
+  .prayer.completed {
+    opacity: 0.65;
+  }
+  
+  /* ======================================================
+     STAR
+     ====================================================== */
+  
+  .star {
+    font-size: 0.95rem;
+    flex-shrink: 0;
+    margin-right: 0.35rem;
+  }
+  
+  /* ======================================================
+     TEXT PARTS
+     ====================================================== */
+  
+  .prayer-name {
+    white-space: nowrap;
+  }
+  
+  .divider {
+    margin: 0 0.25rem;
+    font-size: 0.9rem;
+    opacity: 0.75;
+    filter: drop-shadow(0 0 7px rgba(255,255,255,0.9));
+  }
+  
+  .prayer-time {
+    font-size: 1.35rem;
+    opacity: 0.95;
+  }
+  
+  /* ======================================================
+     FRAME — CORNERS (FIXED)
+     ====================================================== */
+  
+  .frame {
+    position: fixed;
+    width: 450px;
+    height: 450px;
+  
+    background: url("media/frame.png") no-repeat;
+    background-size: contain;
+  
+    pointer-events: none;
+    z-index: 2;
+  
+    filter:
+      drop-shadow(0 0 8px rgba(255,255,255,0.9))
+      drop-shadow(0 0 20px rgba(255,255,255,0.7))
+      drop-shadow(0 0 45px rgba(255,255,255,0.45))
+      drop-shadow(0 0 80px rgba(255,255,255,0.25));
+  }
+  
+  .top-left { top: 0; left: 0; }
+  .top-right { top: 0; right: 0; transform: scaleX(-1); }
+  .bottom-left { bottom: 0; left: 0; transform: scaleY(-1); }
+  .bottom-right { bottom: 0; right: 0; transform: scale(-1,-1); }
+  
+
+  .frame {
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+  /* ======================================================
+     FOOTER
+     ====================================================== */
+  
+  small {
+    display: block;
+    margin-top: 1.6rem;
+    font-size: 0.95rem;
+    color: rgba(255,255,255,0.6);
+    text-shadow: 0 0 6px rgba(255,255,255,0.3);
+  }
+  
+  /* ======================================================
+     ATMOSPHERE
+     ====================================================== */
+  
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+  
+    background:
+      radial-gradient(circle at 50% 30%,
+        rgba(255,255,255,0.06),
+        transparent 55%);
+  
+    pointer-events: none;
+    z-index: 1;
+  }
+  
+  /* ======================================================
+     MOBILE — FRAME FIX (CRITICAL)
+     ====================================================== */
+  
+  @media (max-width: 430px) {
+  
+    .frame {
+      width: 370px;
+      height: 370px;
+      opacity: 0.9;
+    }
+  
+    .top-left {
+      top: -40px;
+      left: -40px;
+    }
+  
+    .top-right {
+      top: -40px;
+      right: -40px;
+    }
+  
+    .bottom-left {
+      bottom: -40px;
+      left: -40px;
+    }
+  
+    .bottom-right {
+      bottom: -40px;
+      right: -40px;
+    }
+  
+    header {
+      font-size: 2.6rem;
+      margin-bottom: 2.2rem;
+    }
+  
+    .prayer {
+      font-size: 1.35rem;
+      padding: 0.45rem 0.8rem;
+    }
+  
+    .prayer-time {
+      font-size: 1.1rem;
+    }
+  
+    .lace {
+      height: 75px;
+    }
+  }

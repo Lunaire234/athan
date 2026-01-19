@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boise Prayer Times Tracker</title>
+  <link rel="manifest" href="manifest.json">
+
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Prayer">
+  
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Italianno&family=Ballet&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Lace at top -->
+  <div class="lace"></div>
+
+  <!-- Four corner frames -->
+  <div class="frame top-left"></div>
+  <div class="frame top-right"></div>
+  <div class="frame bottom-left"></div>
+  <div class="frame bottom-right"></div>
+
+  <div class="container">
+
+    <header class="page-header">
+      <div id="hijri-date" class="ballet-date">Hijri Date</div>
+      <div class="separator">━━━━⊱⋆⊰━━━━</div>
+    </header>
+
+    <section class="prayer-section">
+      <div id="prayer-times">
+        <!-- Prayer times dynamically added -->
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <small>໒꒰ྀི´ ˘ ` ꒱ྀིა</small>
+    </footer>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
